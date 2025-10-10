@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "start:server": "live-server --port=3000 --open=./index.html",
+    "dev:css": "tailwindcss -i ./src/tailwind.css -o ./assets/css/style.css --watch",
+    "start": "concurrently \"npm:start:server\" \"npm run dev:css\"",
+    "minify": "tailwindcss -o ./assets/css/style.min.css --minify"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}
